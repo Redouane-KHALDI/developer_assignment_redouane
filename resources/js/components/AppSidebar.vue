@@ -14,6 +14,16 @@ const mainNavItems: NavItem[] = [
         href: '/dashboard',
         icon: LayoutGrid,
     },
+    {
+        title: 'Upload Transaction',
+        href: '/transactions/upload',
+        icon: LayoutGrid,
+    },
+    {
+        title: 'Transactions',
+        href: '/transactions',
+        icon: LayoutGrid,
+    }
 ];
 
 const footerNavItems: NavItem[] = [
